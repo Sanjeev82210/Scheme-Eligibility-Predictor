@@ -1,0 +1,53 @@
+{
+    "total_samples": 5000,
+    "age_stats": {
+        "mean": 43.5548,
+        "median": 42.0,
+        "std": 18.418774313440128
+    },
+    "income_stats": {
+        "mean": 236144.42811570948,
+        "median": 200792.83507729394,
+        "std": 168454.3977851614
+    },
+    "occupation_distribution": {
+        "Self-Employed": 1102,
+        "Farmer": 734,
+        "Student": 686,
+        "Retired": 683,
+        "Salaried": 595,
+        "Entrepreneur": 461,
+        "MSME": 422,
+        "Cultivator": 317
+    },
+    "category_distribution": {
+        "General": 1474,
+        "Women": 1224,
+        "OBC": 994,
+        "SC": 804,
+        "ST": 504
+    },
+    "location_distribution": {
+        "Maharashtra": 1284,
+        "Telangana": 1210,
+        "Karnataka": 1005,
+        "Delhi": 752,
+        "Tamil Nadu": 749
+    },
+    "education_distribution": {
+        "Undergraduate": 1749,
+        "High School": 1387,
+        "Graduate": 1025,
+        "Primary": 510,
+        "Postgraduate": 329
+    },
+    "scheme_eligibility": {
+        "S001": 568,
+        "S002": 571,
+        "S003": 482,
+        "S004": 1150,
+        "S005": 388,
+        "S006": 1098,
+        "S007": 775
+    }
+}

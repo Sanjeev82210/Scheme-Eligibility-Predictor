@@ -1,0 +1,101 @@
+age,income,occupation,category,location,education,family_size,years_experience,S001,S002,S003,S004,S005,S006,S007
+69,262454.8903531402,Retired,Women,Karnataka,Graduate,2,34,0,0,0,1,0,0,0
+17,93243.93713058018,Self-Employed,ST,Tamil Nadu,Undergraduate,4,0,0,0,0,0,0,1,0
+26,379154.3932654798,Cultivator,Women,Maharashtra,High School,1,0,0,0,0,0,0,0,0
+25,332869.0937346177,MSME,Women,Tamil Nadu,Undergraduate,2,7,0,0,1,0,0,0,1
+36,205096.0292986909,Cultivator,OBC,Karnataka,Undergraduate,2,8,1,0,0,0,0,0,0
+50,480250.14924734895,Salaried,Women,Karnataka,Graduate,1,27,0,0,0,0,0,0,0
+64,145880.22185229792,Self-Employed,General,Delhi,Graduate,7,43,0,0,0,1,0,0,0
+57,242789.05552207548,Entrepreneur,OBC,Maharashtra,High School,4,15,0,0,0,0,0,0,1
+73,54931.19461175903,Retired,OBC,Maharashtra,Graduate,6,36,0,0,0,1,0,0,0
+52,507454.33112208516,Entrepreneur,General,Maharashtra,Undergraduate,3,32,0,0,0,0,0,0,0
+23,23866.3727009692,Self-Employed,SC,Tamil Nadu,High School,1,2,0,0,0,0,0,1,0
+25,317524.27251204656,Self-Employed,SC,Telangana,Graduate,5,7,0,0,0,0,1,1,0
+19,92811.53041456119,Self-Employed,Women,Maharashtra,Postgraduate,1,1,0,0,1,0,0,0,0
+22,117929.63937434873,Student,General,Maharashtra,High School,4,0,0,1,0,0,0,0,0
+63,73688.01387263341,Retired,General,Delhi,High School,2,27,0,0,0,1,0,0,0
+21,67195.68199832988,Student,General,Maharashtra,High School,5,1,0,1,0,0,0,0,0
+19,27574.086180942213,Self-Employed,General,Tamil Nadu,Postgraduate,6,0,0,0,0,0,0,0,0
+42,371576.89873801277,Entrepreneur,General,Delhi,Graduate,7,24,0,0,0,0,0,0,1
+56,290658.0522009871,Entrepreneur,General,Telangana,Graduate,4,28,0,0,0,0,0,0,1
+69,81081.66895357365,Self-Employed,General,Karnataka,Undergraduate,4,26,0,0,0,1,0,0,0
+39,303174.659190373,Farmer,General,Tamil Nadu,High School,1,0,0,0,0,0,0,0,0
+60,213394.65519943106,Retired,Women,Maharashtra,Undergraduate,5,20,0,0,0,1,0,0,0
+59,399796.40551564546,MSME,ST,Telangana,High School,7,0,0,0,0,0,0,1,1
+47,252294.95733635503,Farmer,OBC,Maharashtra,High School,4,9,0,0,0,0,0,0,0
+39,292405.7118639426,Entrepreneur,Women,Karnataka,Undergraduate,5,17,0,0,1,0,0,0,1
+55,229750.58772528655,Self-Employed,Women,Karnataka,Undergraduate,5,20,0,0,1,0,0,0,0
+46,168621.96320897553,Entrepreneur,ST,Delhi,Graduate,5,9,0,0,0,0,0,1,1
+31,319172.4096776619,Entrepreneur,OBC,Karnataka,Undergraduate,5,13,0,0,0,0,0,0,1
+29,360810.79298077506,Self-Employed,Women,Telangana,Undergraduate,3,8,0,0,1,0,1,0,0
+65,11341.124944243256,Self-Employed,Women,Maharashtra,High School,5,43,0,0,1,1,0,0,0
+39,219685.18195201093,Self-Employed,Women,Maharashtra,Graduate,2,20,0,0,1,0,0,0,0
+64,73910.9463918453,Farmer,SC,Delhi,Primary,5,42,1,0,0,1,0,1,0
+68,5905.920302866324,Self-Employed,OBC,Telangana,Undergraduate,1,30,0,0,0,1,0,0,0
+29,450189.8958544487,Salaried,ST,Telangana,Graduate,6,11,0,0,0,0,1,0,0
+30,388911.3737661364,Salaried,SC,Telangana,Graduate,5,12,0,0,0,0,1,1,0
+64,277142.1610486844,Farmer,ST,Telangana,Primary,5,13,0,0,0,1,0,1,0
+71,37226.62790705288,Farmer,Women,Tamil Nadu,Primary,2,34,1,0,0,1,0,0,0
+69,69251.024360854,Farmer,SC,Delhi,Undergraduate,5,14,1,0,0,1,0,1,0
+23,37456.96882999005,Self-Employed,General,Telangana,High School,6,0,0,0,0,0,1,0,0
+41,184464.6535907213,Self-Employed,Women,Karnataka,Graduate,5,20,0,0,1,0,0,0,0
+44,121407.16345956527,Self-Employed,Women,Tamil Nadu,Postgraduate,7,21,0,0,1,0,0,0,0
+32,466884.7175065409,Cultivator,SC,Delhi,Primary,2,14,0,0,0,0,0,0,0
+63,103675.90611288454,Self-Employed,ST,Delhi,High School,5,22,0,0,0,1,0,1,0
+28,258530.58911190854,MSME,SC,Delhi,Undergraduate,4,10,0,0,0,0,0,1,1
+45,416731.7126029826,Cultivator,Women,Telangana,Primary,2,17,0,0,0,0,0,0,0
+69,199884.65605163045,Farmer,Women,Tamil Nadu,Primary,5,13,1,0,0,1,0,0,0
+59,397905.09151920374,Entrepreneur,Women,Telangana,Undergraduate,5,29,0,0,1,0,0,0,1
+83,87825.13458309346,Retired,General,Maharashtra,Graduate,2,15,0,0,0,1,0,0,0
+46,550851.8868754624,Entrepreneur,General,Telangana,Postgraduate,5,10,0,0,0,0,0,0,0
+15,115473.02975137245,Student,Women,Karnataka,Undergraduate,2,0,0,1,0,0,0,0,0
+46,400714.15711070976,Farmer,ST,Tamil Nadu,High School,4,23,0,0,0,0,0,0,0
+43,502411.1239055128,Self-Employed,ST,Maharashtra,High School,5,25,0,0,0,0,0,0,0
+35,41225.814704798366,Salaried,General,Karnataka,Undergraduate,2,2,0,0,0,0,0,0,0
+61,440063.9042787041,Retired,SC,Delhi,High School,4,13,0,0,0,1,0,0,0
+53,206102.70430679194,Self-Employed,Women,Telangana,Graduate,4,19,0,0,1,0,0,0,0
+56,415508.87929456175,Salaried,General,Tamil Nadu,Postgraduate,4,19,0,0,0,0,0,0,0
+51,333275.4718607075,Entrepreneur,OBC,Maharashtra,Graduate,4,16,0,0,0,0,0,0,1
+40,375567.80806649406,Self-Employed,SC,Karnataka,Undergraduate,3,19,0,0,0,0,0,1,0
+51,288928.19426456845,Entrepreneur,Women,Karnataka,Undergraduate,3,17,0,0,1,0,0,0,1
+74,82133.02795970357,Farmer,OBC,Telangana,Primary,6,20,1,0,0,1,0,0,0
+62,111379.00633958103,Retired,SC,Maharashtra,Undergraduate,2,16,0,0,0,1,0,1,0
+44,491581.2765897588,Salaried,General,Karnataka,High School,2,15,0,0,0,0,0,0,0
+39,223339.06267596263,Farmer,SC,Karnataka,Primary,2,21,1,0,0,0,0,1,0
+53,97841.78403070392,MSME,Women,Tamil Nadu,Undergraduate,2,7,0,0,1,0,0,0,1
+46,305711.68204612925,Entrepreneur,SC,Telangana,High School,1,15,0,0,0,0,0,1,1
+48,210087.8029861985,Self-Employed,SC,Karnataka,High School,2,3,0,0,0,0,0,1,0
+32,368642.06368017074,MSME,OBC,Karnataka,Graduate,2,14,0,0,0,0,0,0,1
+52,386168.2755830985,Entrepreneur,Women,Karnataka,Graduate,3,27,0,0,1,0,0,0,1
+41,275500.61237794,Entrepreneur,General,Delhi,Postgraduate,2,13,0,0,0,0,0,0,1
+38,376997.9801054479,Cultivator,OBC,Maharashtra,Primary,2,4,0,0,0,0,0,0,0
+25,343283.8499865988,Self-Employed,Women,Telangana,Undergraduate,4,1,0,0,1,0,1,0,0
+81,91825.70152364325,Retired,OBC,Telangana,High School,5,14,0,0,0,1,0,0,0
+65,77320.10214619586,Farmer,Women,Telangana,Primary,4,38,1,0,0,1,0,0,0
+35,230980.48891934898,MSME,Women,Telangana,Graduate,4,17,0,0,1,0,1,0,1
+54,661709.8355761867,Farmer,General,Telangana,Primary,4,10,0,0,0,0,0,0,0
+18,126707.16243703259,Student,ST,Telangana,Undergraduate,4,0,0,1,0,0,1,1,0
+20,188295.8326379125,Self-Employed,Women,Karnataka,Graduate,6,2,0,0,1,0,0,0,0
+34,406273.89851263794,Self-Employed,General,Maharashtra,Graduate,4,5,0,0,0,0,0,0,0
+45,259649.9721187468,Cultivator,Women,Telangana,High School,2,5,0,0,0,0,0,0,0
+50,363359.6216026084,Self-Employed,Women,Maharashtra,Graduate,4,25,0,0,1,0,0,0,0
+23,106272.98233124409,Self-Employed,General,Telangana,Undergraduate,4,2,0,0,0,0,1,0,0
+31,203788.00872839396,Entrepreneur,General,Maharashtra,Graduate,4,12,0,0,0,0,0,0,1
+11,81219.68785967039,Student,Women,Maharashtra,Undergraduate,4,0,0,0,0,0,0,0,0
+72,153835.75720986517,Retired,General,Maharashtra,Undergraduate,5,24,0,0,0,1,0,0,0
+17,196027.06820378706,Student,ST,Telangana,High School,1,0,0,1,0,0,0,1,0
+24,125848.7253094813,Student,Women,Karnataka,Undergraduate,4,1,0,1,0,0,0,0,0
+49,630577.9520702119,Self-Employed,General,Maharashtra,High School,5,2,0,0,0,0,0,0,0
+35,475015.7808329283,MSME,General,Karnataka,Graduate,4,3,0,0,0,0,0,0,1
+62,128403.83215140643,Retired,General,Karnataka,Undergraduate,2,28,0,0,0,1,0,0,0
+53,235872.0120927444,Entrepreneur,OBC,Tamil Nadu,High School,5,27,0,0,0,0,0,0,1
+68,148385.60574046653,Retired,OBC,Maharashtra,Undergraduate,6,32,0,0,0,1,0,0,0
+36,273018.89570040937,Entrepreneur,Women,Maharashtra,Graduate,6,3,0,0,1,0,0,0,1
+53,285966.8724182503,Self-Employed,SC,Telangana,Undergraduate,3,11,0,0,0,0,0,1,0
+33,324948.3386718826,Farmer,SC,Karnataka,Primary,4,15,0,0,0,0,0,1,0
+52,181926.22813407166,Salaried,OBC,Delhi,Undergraduate,4,29,0,0,0,0,0,0,0
+39,217424.76646269925,Cultivator,OBC,Delhi,High School,5,20,1,0,0,0,0,0,0
+41,266170.38967503945,Self-Employed,General,Telangana,Graduate,5,23,0,0,0,0,0,0,0
+44,746138.574531993,MSME,OBC,Delhi,Graduate,2,4,0,0,0,0,0,0,0
+70,154491.10249344114,Farmer,OBC,Maharashtra,High School,5,34,1,0,0,1,0,0,0
+33,147319.42358199225,Salaried,General,Karnataka,High School,5,15,0,0,0,0,0,0,0

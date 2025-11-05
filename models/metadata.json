@@ -1,0 +1,173 @@
+{
+    "model_type": "random_forest",
+    "feature_cols": [
+        "age",
+        "income",
+        "occupation",
+        "category",
+        "location",
+        "education",
+        "family_size",
+        "years_experience"
+    ],
+    "label_cols": [
+        "S001",
+        "S002",
+        "S003",
+        "S004",
+        "S005",
+        "S006",
+        "S007"
+    ],
+    "scheme_info": {
+        "S001": "PM-KISAN (Farmer Income Support)",
+        "S002": "National Scholarship for Students",
+        "S003": "Women Entrepreneurship Program",
+        "S004": "Senior Citizen Pension Yojana",
+        "S005": "Telangana State Skill Mission",
+        "S006": "SC/ST Welfare Scheme",
+        "S007": "MSME Support Scheme"
+    },
+    "evaluation_results": {
+        "S001": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "roc_auc": 1.0,
+            "confusion_matrix": [
+                [
+                    886,
+                    0
+                ],
+                [
+                    0,
+                    114
+                ]
+            ],
+            "scheme_name": "PM-KISAN (Farmer Income Support)",
+            "total_eligible": 114,
+            "predicted_eligible": 114
+        },
+        "S002": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "roc_auc": 1.0,
+            "confusion_matrix": [
+                [
+                    889,
+                    0
+                ],
+                [
+                    0,
+                    111
+                ]
+            ],
+            "scheme_name": "National Scholarship for Students",
+            "total_eligible": 111,
+            "predicted_eligible": 111
+        },
+        "S003": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "roc_auc": 1.0,
+            "confusion_matrix": [
+                [
+                    903,
+                    0
+                ],
+                [
+                    0,
+                    97
+                ]
+            ],
+            "scheme_name": "Women Entrepreneurship Program",
+            "total_eligible": 97,
+            "predicted_eligible": 97
+        },
+        "S004": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "roc_auc": 1.0,
+            "confusion_matrix": [
+                [
+                    756,
+                    0
+                ],
+                [
+                    0,
+                    244
+                ]
+            ],
+            "scheme_name": "Senior Citizen Pension Yojana",
+            "total_eligible": 244,
+            "predicted_eligible": 244
+        },
+        "S005": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "roc_auc": 1.0,
+            "confusion_matrix": [
+                [
+                    928,
+                    0
+                ],
+                [
+                    0,
+                    72
+                ]
+            ],
+            "scheme_name": "Telangana State Skill Mission",
+            "total_eligible": 72,
+            "predicted_eligible": 72
+        },
+        "S006": {
+            "accuracy": 0.999,
+            "precision": 0.9957264957264957,
+            "recall": 1.0,
+            "f1_score": 0.9978586723768736,
+            "roc_auc": 1.0,
+            "confusion_matrix": [
+                [
+                    766,
+                    1
+                ],
+                [
+                    0,
+                    233
+                ]
+            ],
+            "scheme_name": "SC/ST Welfare Scheme",
+            "total_eligible": 233,
+            "predicted_eligible": 234
+        },
+        "S007": {
+            "accuracy": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1_score": 1.0,
+            "roc_auc": 1.0,
+            "confusion_matrix": [
+                [
+                    864,
+                    0
+                ],
+                [
+                    0,
+                    136
+                ]
+            ],
+            "scheme_name": "MSME Support Scheme",
+            "total_eligible": 136,
+            "predicted_eligible": 136
+        }
+    }
+}
